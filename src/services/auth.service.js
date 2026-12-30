@@ -4,7 +4,9 @@ import ENVIRONMENT from "../configs/environment.config.js"
 import mailerTransport from "../configs/mailer.config.js"
 import { actualizarUsuarioPorId } from "../repository/user.repository.js"
 
-const URL_FRONTEND = (process.env.URL_FRONTEND || "http://localhost:5173").replace(/\/+$/, "")
+const URL_FRONTEND = (
+    process.env.URL_FRONTEND || "https://TU-FRONTEND.vercel.app"
+).replace(/\/+$/, "")
 const RESET_PASSWORD_TOKEN_EXPIRATION = "1h"
 
 export function generarTokenVerificacion(usuario) {
