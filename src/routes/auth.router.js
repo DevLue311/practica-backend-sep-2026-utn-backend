@@ -4,7 +4,7 @@ import authController from "../controllers/auth.controller.js"
 const AuthRouter = express.Router()
 
 AuthRouter.post(
-    "/register",
+    "register",
     authController.register
 )
 
