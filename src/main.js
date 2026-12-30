@@ -104,3 +104,5 @@ connectMongoDB()
 
 
 /* cambios */
+
+console.log(ENVIRONMENT.MONGO_DB_URL)
